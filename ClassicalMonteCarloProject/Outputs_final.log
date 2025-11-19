@@ -1,0 +1,68 @@
+[Running] python -u "c:\Users\praga\Quantum_Project_Python\rough_MonteCarlo.py"
+--- Running Monte Carlo Simulations ---
+Throws: 1000       | Est. Pi: 3.21200000 | Error: 2.24114 %
+Throws: 5000       | Est. Pi: 3.13120000 | Error: 0.33081 %
+Throws: 10000      | Est. Pi: 3.12640000 | Error: 0.48360 %
+Throws: 50000      | Est. Pi: 3.13248000 | Error: 0.29006 %
+Throws: 100000     | Est. Pi: 3.14228000 | Error: 0.02188 %
+Throws: 500000     | Est. Pi: 3.14064800 | Error: 0.03007 %
+Throws: 1000000    | Est. Pi: 3.13964800 | Error: 0.06190 %
+Throws: 5000000    | Est. Pi: 3.14030800 | Error: 0.04089 %
+Throws: 10000000   | Est. Pi: 3.14096680 | Error: 0.01992 %
+Throws: 50000000   | Est. Pi: 3.14198608 | Error: 0.01252 %
+--- Simulation Complete ---
+Generating plot...
+
+[Done] exited with code=0 in 48.308 seconds
+
+[Running] python -u "c:\Users\praga\Quantum_Project_Python\rough_MonteCarlo.py"
+--- Running Monte Carlo Simulations ---
+Throws: 1000       | Est. Pi: 3.02800000 | Error: 3.61577 %
+Throws: 5000       | Est. Pi: 3.11840000 | Error: 0.73825 %
+Throws: 10000      | Est. Pi: 3.13880000 | Error: 0.08889 %
+Throws: 50000      | Est. Pi: 3.14304000 | Error: 0.04607 %
+Throws: 100000     | Est. Pi: 3.15260000 | Error: 0.35037 %
+Throws: 500000     | Est. Pi: 3.14440800 | Error: 0.08962 %
+Throws: 1000000    | Est. Pi: 3.13982400 | Error: 0.05630 %
+Throws: 5000000    | Est. Pi: 3.14239440 | Error: 0.02552 %
+Throws: 10000000   | Est. Pi: 3.14119040 | Error: 0.01280 %
+Throws: 50000000   | Est. Pi: 3.14182840 | Error: 0.00750 %
+--- Simulation Complete ---
+Generating plot...
+
+[Done] exited with code=0 in 52.5 seconds
+
+[Running] python -u "c:\Users\praga\Quantum_Project_Python\rough_MonteCarlo.py"
+--- Running Monte Carlo Simulations ---
+Throws: 1000       | Est. Pi: 3.11200000 | Error: 0.94196 %
+Throws: 5000       | Est. Pi: 3.16000000 | Error: 0.58592 %
+Throws: 10000      | Est. Pi: 3.14680000 | Error: 0.16575 %
+Throws: 50000      | Est. Pi: 3.14256000 | Error: 0.03079 %
+Throws: 100000     | Est. Pi: 3.13496000 | Error: 0.21112 %
+Throws: 500000     | Est. Pi: 3.14059200 | Error: 0.03185 %
+Throws: 1000000    | Est. Pi: 3.14002400 | Error: 0.04993 %
+Throws: 5000000    | Est. Pi: 3.14137360 | Error: 0.00697 %
+Throws: 10000000   | Est. Pi: 3.14288160 | Error: 0.04103 %
+Throws: 50000000   | Est. Pi: 3.14181688 | Error: 0.00714 %
+--- Simulation Complete ---
+Generating plot...
+
+[Done] exited with code=0 in 51.415 seconds
+
+[Running] python -u "c:\Users\praga\Quantum_Project_Python\rough_MonteCarlo.py"
+--- Running Monte Carlo Simulations ---
+Throws: 1000       | Est. Pi: 3.17200000 | Error: 0.96790 %
+Throws: 5000       | Est. Pi: 3.14960000 | Error: 0.25488 %
+Throws: 10000      | Est. Pi: 3.13280000 | Error: 0.27988 %
+Throws: 50000      | Est. Pi: 3.13584000 | Error: 0.18311 %
+Throws: 100000     | Est. Pi: 3.14268000 | Error: 0.03461 %
+Throws: 500000     | Est. Pi: 3.14111200 | Error: 0.01530 %
+Throws: 1000000    | Est. Pi: 3.13837200 | Error: 0.10252 %
+Throws: 5000000    | Est. Pi: 3.14201040 | Error: 0.01330 %
+Throws: 10000000   | Est. Pi: 3.14232360 | Error: 0.02327 %
+Throws: 50000000   | Est. Pi: 3.14135064 | Error: 0.00770 %
+--- Simulation Complete ---
+Generating plot...
+
+[Done] exited with code=0 in 48.073 seconds
+
